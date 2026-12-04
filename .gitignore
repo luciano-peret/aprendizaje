@@ -1,0 +1,5 @@
+# Archivos que crea la Mac
+.DS_Store
+
+# Secretos (claves, tokens)
+.env
