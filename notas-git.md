@@ -9,6 +9,10 @@
 
 Esas letras con guion se llaman opciones (o flags). Le cambian el comportamiento a un comando. En vez de hacer lo que hace siempre, el comando hace una variante.
 
+------------------------------------------------------------------------------------------------
+
+EXPLICACION DE LETRAS CON(-) ANTES DE UN COMANDO
+
 Los que viste:
 
 git switch -c agrego-progreso
@@ -29,3 +33,20 @@ Dos guiones van con una palabra (--oneline).
 Muchas veces son la misma opción escrita de dos formas, por ejemplo -m y --message.
 
 Tip: para ver qué opciones tiene un comando de Git, escribí git switch -h (por ejemplo) y apretá Enter. Te muestra un resumen.
+
+-----------------------------------------------------------------------------------------------
+
+ COMANDOS PARA CREAR UNA RAMA Y UN PR
+
+- git switch -c nombre: crear una rama y pasarte a ella
+- git switch main: volver a main
+- git branch: ver las ramas (-a muestra también las de GitHub)
+- git push -u origin nombre: subir una rama nueva
+- Pull request: abrirlo, revisar en Files changed y mergear
+- git pull: traer a tu Mac los cambios de GitHub
+- git branch -d y git fetch --prune: limpiar ramas viejas
+
+- Qué son las opciones con guion (-c, -m, --oneline)
+
+El flujo de trabajo es siempre el mismo: rama → commit → push → PR → revisión → merge → pull → limpiar. Así se trabaja en cualquier equipo de automatización.
+-----------------------------------------------------------------------------------------------
