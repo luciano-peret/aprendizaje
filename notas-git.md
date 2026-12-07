@@ -6,3 +6,26 @@
 - git push: subir los commits a GitHub
 - git log --oneline: ver el historial
 - .gitignore: evitar que se suban basura y secretos
+
+Esas letras con guion se llaman opciones (o flags). Le cambian el comportamiento a un comando. En vez de hacer lo que hace siempre, el comando hace una variante.
+
+Los que viste:
+
+git switch -c agrego-progreso
+git switch solo: te pasa a una rama que ya existe.
+Con -c (de create): crea la rama y te pasa a ella.
+open -e PROGRESO.md
+open solo: abre el archivo con el programa que la Mac tenga por defecto para ese tipo de archivo. Puede ser VS Code o cualquier otro.
+Con -e (de editor): lo abre siempre en TextEdit.
+git commit -m "..."
+Con -m (de message): ponés el mensaje del commit ahí mismo. Sin -m, Git abre un editor en la Terminal para que lo escribas, y para alguien que recién empieza eso es incómodo.
+git log --oneline
+Es lo mismo, pero con nombre largo y dos guiones. Muestra cada commit en una sola línea.
+
+Regla general:
+
+Un guion va con una letra (-c).
+Dos guiones van con una palabra (--oneline).
+Muchas veces son la misma opción escrita de dos formas, por ejemplo -m y --message.
+
+Tip: para ver qué opciones tiene un comando de Git, escribí git switch -h (por ejemplo) y apretá Enter. Te muestra un resumen.
