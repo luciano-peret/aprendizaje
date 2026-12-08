@@ -5,7 +5,7 @@
 - Cuenta de GitHub con 2FA
 - Repo "aprendizaje" creado y publicado
 
-## Etapa 1: Git y GitHub (en curso)
+## Etapa 1: Git y GitHub (cerrada)
 - Ciclo básico: status, add, commit, push
 - .gitignore para no subir basura ni secretos
-- Ramas y pull requests (en curso)
+- Ramas y pull requests (hecho)
