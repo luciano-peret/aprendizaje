@@ -23,6 +23,7 @@ Las guías explican cómo y cuándo usar cada cosa, para poder hacer los desafí
 2. [Conflictos: qué son y cómo resolverlos](etapa-1-git/02-conflictos.md)
 3. [Ayuda memoria de comandos](etapa-1-git/03-comandos.md)
 4. [Archivos del repo: qué es cada uno](etapa-1-git/04-archivos-del-repo.md)
+5. [VS Code: configuración y uso](etapa-1-git/05-vscode.md)
 
 ## Etapa 2: Python aplicado a QA ⏳ próxima
 

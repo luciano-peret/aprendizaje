@@ -52,8 +52,26 @@ git switch -c nombre-de-la-rama
 code ruta/del/archivo.md
 ```
 
-- Editás y guardás (con Auto Save se guarda solo).
-- Si el archivo no existe, `code` lo crea.
+- **Si el archivo existe**, `code` lo abre y editás lo que necesites.
+- **Si el archivo no existe**, `code` lo crea vacío y lo abre.
+- Guardás con Cmd + S (o se guarda solo con Auto Save).
+
+**Si la tarea toca varios archivos, editalos todos en esta misma rama.**
+Una rama es para una tarea, no para un archivo.
+
+Ejemplo: crear una guía nueva y agregar su link en `PROGRESO.md`.
+
+1. `code etapa-1-git/05-vscode.md` → creás la guía y la guardás.
+2. `code PROGRESO.md` → agregás el link y guardás.
+3. Repetís `code` con cada archivo que la tarea necesite.
+   Cada uno se abre en una pestaña nueva de VS Code.
+4. Antes del `add`, `git status` tiene que mostrar **todos** los archivos que tocaste.
+
+**Si te olvidaste algo después del commit o del push:** mientras el PR no esté
+mergeado, editás, hacés `add` + `commit` + `git push` en la misma rama
+y el PR se actualiza solo.
+
+**Si la rama ya se mergeó:** arrancá una rama nueva desde `main`.
 
 ### 4. Revisar qué cambió
 
