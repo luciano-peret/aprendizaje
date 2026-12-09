@@ -3,3 +3,4 @@
 
 # Secretos (claves, tokens)
 .env
+.venv/
