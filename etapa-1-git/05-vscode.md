@@ -36,3 +36,36 @@
 - **Cmd + Shift + P** → paleta de comandos: buscar cualquier acción de VS Code por nombre.
 - **Cmd + A** → seleccionar todo (para reemplazar el contenido de un archivo).
 - Abajo a la izquierda → rama actual.
+
+## Extensiones instaladas
+
+Regla: **pocas y útiles**. Cada extensión suma ruido, y algunas hacen el trabajo
+que quiero aprender.
+
+**Python** (Microsoft)
+- Para qué: colorea el código, marca errores mientras escribo, corre scripts y tests.
+- Trae incluidas Pylance y Python Debugger.
+- Cuándo la uso: desde la etapa 2.
+
+**markdownlint** (David Anson)
+- Para qué: marca problemas de formato en archivos `.md`
+  (títulos, listas, espacios de más).
+- Cuándo la uso: al escribir o corregir guías. Los avisos aparecen subrayados;
+  pasando el mouse por encima explica qué corregir.
+
+**Spanish – Code Spell Checker** (Street Side Software)
+- Para qué: corrector ortográfico en español.
+- Si marca palabras técnicas (`commit`, `push`): clic en la palabra →
+  bombita amarilla → agregar al diccionario.
+
+**Descartadas por ahora**
+- GitLens: demasiada información. Primero domino Git desde la Terminal.
+- Copilot y otros asistentes de IA: etapa 4.
+
+## Cómo instalar una extensión de forma segura
+
+1. **Cmd + Shift + X** → panel de extensiones.
+2. Buscar por nombre.
+3. **Verificar el publicador** (tilde azul) y la cantidad de descargas.
+   Las extensiones ejecutan código en mi Mac: hay copias truchas con nombres parecidos.
+4. **Install**.

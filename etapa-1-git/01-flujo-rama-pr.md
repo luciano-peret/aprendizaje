@@ -98,7 +98,7 @@ git add ruta/del/archivo.md
 ### 6. Guardar el cambio (commit)
 
 ```
-git commit -m "Agrego guía del flujo de ramas y PR"
+git commit -m "Agrego guía del flujo de ramascode etapa-1-git/05-vscode.md y PR"
 ```
 
 - **Mensaje:** que diga qué cambiaste, empezando con un verbo
@@ -192,3 +192,16 @@ revisar Files changed → merge → volver a main → pull → limpiar**
 
 **GitHub dice "This branch has conflicts"**
 - Qué hacer: ver `02-conflictos.md`.
+
+**Aparece `dquote>` después de un commit**
+- Qué significa: quedó una comilla abierta (pusiste comillas dobles dentro del mensaje).
+- Qué hacer: Ctrl + C para cancelar y reescribirlo. Dentro del mensaje usá
+  comillas simples o ninguna.
+
+**`fatal: '...' does not appear to be a git repository`** al hacer push
+- Qué significa: falta `origin`. Git tomó el nombre de la rama como si fuera el repo.
+- Qué hacer: `git push -u origin nombre-de-la-rama`.
+
+**`fatal: a branch named '...' already exists`** al querer borrar una rama
+- Qué significa: escribiste `git branch nombre` sin `-d`, y eso intenta crearla.
+- Qué hacer: `git branch -d nombre`.
