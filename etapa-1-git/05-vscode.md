@@ -10,20 +10,24 @@
 ## Configuración que hice (una sola vez)
 
 **Comando `code` en la Terminal**
+
 - Cmd + Shift + P → `shell command` → **Install 'code' ... in PATH**.
   A la pregunta de instalar Copilot CLI, respondí **No**.
 - Cerrar y reabrir la Terminal. Verificar con `code --version`.
 
 **Confiar en la carpeta del repo (Workspace Trust)**
+
 - Abajo a la izquierda, **Restricted Mode** → **Trust**.
 - Por qué: VS Code limita funciones en carpetas que no conoce.
   Solo confío en carpetas mías. Nunca en código bajado de internet sin revisar.
 - Síntoma de no haberlo hecho: letras con acento marcadas con un recuadro.
 
 **Auto Save**
+
 - Menú **File** → **Auto Save** (con tilde). Guarda solo al dejar de escribir.
 
 **Copilot (IA de GitHub)**
+
 - No inicié sesión y cerré el panel Chat. Mientras aprendo, no quiero que me complete
   las cosas. Lo vemos en la etapa 4.
 
@@ -43,22 +47,26 @@ Regla: **pocas y útiles**. Cada extensión suma ruido, y algunas hacen el traba
 que quiero aprender.
 
 **Python** (Microsoft)
+
 - Para qué: colorea el código, marca errores mientras escribo, corre scripts y tests.
 - Trae incluidas Pylance y Python Debugger.
 - Cuándo la uso: desde la etapa 2.
 
 **markdownlint** (David Anson)
+
 - Para qué: marca problemas de formato en archivos `.md`
   (títulos, listas, espacios de más).
 - Cuándo la uso: al escribir o corregir guías. Los avisos aparecen subrayados;
   pasando el mouse por encima explica qué corregir.
 
 **Spanish – Code Spell Checker** (Street Side Software)
+
 - Para qué: corrector ortográfico en español.
 - Si marca palabras técnicas (`commit`, `push`): clic en la palabra →
   bombita amarilla → agregar al diccionario.
 
 **Descartadas por ahora**
+
 - GitLens: demasiada información. Primero domino Git desde la Terminal.
 - Copilot y otros asistentes de IA: etapa 4.
 
